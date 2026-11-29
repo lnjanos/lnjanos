@@ -2,13 +2,13 @@
 
 ## Dance mods in Penumbra
 
-- **[Dancy](https://github.com/lnjanos/Dancy)** — Two dances using the same emote? Move one animation onto a different emote and keep both available.
-- **[Soundy](https://github.com/lnjanos/yueImport)** — Keep the dance, change the song. Import your own audio or a YouTube track into a Penumbra mod.
+- **[Dancy](https://github.com/lnjanos/Dancy)** — If a dance mod replaces an emote you haven’t unlocked in FFXIV, use Dancy to bind its animation to one you already have. You can also give two dances separate triggers when they use the same emote.
+- **[Soundy](https://github.com/lnjanos/yueImport)** — Swap the music in a Penumbra dance mod with local audio or a YouTube track. Hosting a set? SoundyQ lets players send song requests by tell and lets you decide what goes into the queue.
 
 ## Tells and targeting
 
-- **[CrystalSync](https://github.com/lnjanos/crystalsync)** — Step away from the keyboard and answer a tell from Discord on your phone while FFXIV is running.
-- **[Peeping Tim](https://github.com/lnjanos/peepingtim)** — See who just had you targeted. Right-click their name to open their adventurer plate, send a tell or return the attention with a dote.
+- **[CrystalSync](https://github.com/lnjanos/crystalsync)** — Receive FFXIV tells on your phone and reply to the player from Discord while the game is running. If you forgot to connect before stepping away, you can start sync by DM when remote control is enabled.
+- **[Peeping Tim](https://github.com/lnjanos/peepingtim)** — Catch a quick peek and act on it. Right-click a recent viewer to send a tell or open their adventurer plate. If they’re still nearby, you can inspect their gear or give them a /dote.
 
 ## Install in Dalamud
 
